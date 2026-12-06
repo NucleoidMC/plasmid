@@ -141,6 +141,8 @@ public abstract class PlayerManagerMixin implements PlayerManagerAccess {
         }
 
         player.setServerLevel(world);
+
+        player.getAdvancements().reload(this.server.getAdvancements());
     }
 
     @Unique
